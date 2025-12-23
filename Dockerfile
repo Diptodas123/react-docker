@@ -40,7 +40,7 @@ RUN npm install
 COPY . .
 
 # expose the port the app runs on
-EXPOSE 5173:5173
+EXPOSE 5173
 
 # command to run the app
 CMD ["npm", "run", "dev"]
